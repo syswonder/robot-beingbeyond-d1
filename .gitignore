@@ -25,3 +25,6 @@ models/*.npz
 
 tools/yolo_train/train.log
 
+# Local agent guidelines — personal working notes, not part of the deployment.
+CLAUDE.md
+
