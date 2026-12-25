@@ -1,3 +1,20 @@
+> [!IMPORTANT]
+> **仓库已迁移并准备归档**：本仓库已迁入主仓 [`syswonder/robonix`](https://github.com/syswonder/robonix/tree/dev)（`dev` 分支），后续不再在原仓更新。新功能、修复与 Issue 请统一在主仓跟进。
+>
+> - **新主仓目录**：[`robots/beingbeyond-d1/`](https://github.com/syswonder/robonix/tree/dev/robots/beingbeyond-d1/)
+> - **已合并主仓 PR**：[#480](https://github.com/syswonder/robonix/pull/480)（`fd512a2cb3`）、[#489](https://github.com/syswonder/robonix/pull/489)（`a7567d4c94`，Hub 资产回填）
+> - **本仓最后可用版本**：`main` @ `182e2b4d0b`
+>
+> **切换步骤**：
+> ```bash
+> git clone -b dev https://github.com/syswonder/robonix.git
+> cd robonix
+> export ROBONIX_SOURCE_PATH="$(pwd -P)"
+> # 从 Robonix Hub 拉取 URDF 网格与 YOLO 权重
+> bash "robots/beingbeyond-d1/scripts/fetch_assets.sh"
+> rbnx build -f "$ROBONIX_SOURCE_PATH/robots/beingbeyond-d1/robonix_manifest.yaml"
+> ```
+
 # robot-beingbeyond-d1
 
 *[English](./README.md)*
