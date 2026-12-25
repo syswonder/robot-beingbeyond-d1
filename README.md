@@ -1,3 +1,20 @@
+> [!IMPORTANT]
+> **Archived / Migrated to Monorepo**: This repository has been migrated into [`syswonder/robonix`](https://github.com/syswonder/robonix/tree/dev) (`dev` branch) and is frozen for archival. All future development, bug fixes, and issues are tracked in the monorepo.
+>
+> - **New location**: [`robots/beingbeyond-d1/`](https://github.com/syswonder/robonix/tree/dev/robots/beingbeyond-d1/)
+> - **Merged PR(s)**: [#480](https://github.com/syswonder/robonix/pull/480) (`fd512a2cb3`, robot migration), [#489](https://github.com/syswonder/robonix/pull/489) (`a7567d4c94`, Robonix Hub assets URLs)
+> - **Last standalone version**: `main` @ `182e2b4d0b`
+>
+> **How to switch**:
+> ```bash
+> git clone -b dev https://github.com/syswonder/robonix.git
+> cd robonix
+> export ROBONIX_SOURCE_PATH="$(pwd -P)"
+> # Download URDF meshes and YOLO weights from Robonix Hub
+> bash "robots/beingbeyond-d1/scripts/fetch_assets.sh"
+> rbnx build -f "$ROBONIX_SOURCE_PATH/robots/beingbeyond-d1/robonix_manifest.yaml"
+> ```
+
 # robot-beingbeyond-d1
 
 *[中文版](./README_CN.md)*
